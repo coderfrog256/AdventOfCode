@@ -29,12 +29,7 @@ func main() {
 		if err != nil {
 			log.Fatal(err)
 		}
-		old, ok := occur[val]
-		if !ok {
-			occur[val] = 1
-		} else {
-			occur[val] = old + 1
-		}
+		occur[val]++
 	}
 	pairs := make([]pair, 0)
 	for val, count := range occur {
